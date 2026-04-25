@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ================ RIGHT-SIDE PANEL (slide 2 only) ================ -->
+  <div class="panel" id="panel">
+    <!-- Aurora blobs inside panel -->
+    <div class="aurora a1"></div>
+    <div class="aurora a2"></div>
+    <!-- Confetti inside panel -->
+    <svg class="confetti" viewBox="0 0 230 130" preserveAspectRatio="none" aria-hidden="true">
+      <g>
+        <rect class="bit" x="20"  y="14" width="3" height="7" fill="#FFD966" transform="rotate(20 20 14)"/>
+        <rect class="bit" x="60"  y="8"  width="3" height="6" fill="#4ADE80" transform="rotate(-15 60 8)"/>
+        <rect class="bit" x="105" y="18" width="3" height="7" fill="#EF3B32" transform="rotate(35 105 18)"/>
+        <rect class="bit" x="160" y="10" width="3" height="6" fill="#60A5FA" transform="rotate(-25 160 10)"/>
+        <rect class="bit" x="200" y="20" width="3" height="7" fill="#FFD966" transform="rotate(10 200 20)"/>
+        <rect class="bit" x="40"  y="90" width="3" height="6" fill="#A78BFA" transform="rotate(-40 40 90)"/>
+        <rect class="bit" x="140" y="100" width="3" height="7" fill="#EF3B32" transform="rotate(18 140 100)"/>
+        <circle class="bit" cx="80"  cy="60" r="1.4" fill="#60A5FA"/>
+        <circle class="bit" cx="180" cy="50" r="1.2" fill="#A78BFA"/>
+        <circle class="bit" cx="30"  cy="105" r="1.3" fill="#FFD966"/>
+      </g>
+    </svg>
+    <!-- Streak -->
+    <div class="streak"></div>
+  </div>
+
+  <!-- ================ CARDS (slide 1) ================ -->
+  <div class="card card-1" id="card1">
+    <div class="card-ico">
+      <svg viewBox="0 0 20 20" width="22" height="22">
+        <circle cx="10" cy="10" r="8" fill="none" stroke="#22D3EE" stroke-width="1.5"/>
+        <circle cx="10" cy="10" r="4.5" fill="none" stroke="#22D3EE" stroke-width="1.2"/>
+        <circle cx="10" cy="10" r="1.6" fill="#22D3EE"/>
+      </svg>
+    </div>
+    <div class="card-num">۵۰۰</div>
+    <div class="card-unit">گیگ</div>
+    <div class="card-caption">حجم اینترنت</div>
+  </div>
+
+  <div class="card card-2" id="card2">
+    <div class="card-ico">
+      <svg viewBox="0 0 20 20" width="22" height="22">
+        <circle cx="10" cy="10" r="8" fill="none" stroke="#FFD966" stroke-width="1.5"/>
+        <path d="M10 5 L10 10 L13 12" stroke="#FFD966" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <div class="card-num">۱</div>
+    <div class="card-unit">ساله</div>
+    <div class="card-caption">اعتبار سرویس</div>
+  </div>
+
+  <div class="card card-3" id="card3">
+    <div class="card-ico">
+      <svg viewBox="0 0 22 16" width="24" height="18">
+        <rect x="1" y="2" width="20" height="12" rx="2" fill="none" stroke="#4ADE80" stroke-width="1.4"/>
+        <rect x="15" y="5" width="4" height="3" rx="0.5" fill="#4ADE80"/>
+        <circle cx="5" cy="11" r="0.9" fill="#4ADE80"/>
+        <circle cx="8" cy="11" r="0.9" fill="#4ADE80"/>
+      </svg>
+    </div>
+    <div class="card-num small">مودم</div>
+    <div class="card-unit">+ سیم</div>
+    <div class="card-caption">رایگان</div>
+  </div>
+
+  <div class="card card-4" id="card4">
+    <div class="card-ico">
+      <svg viewBox="0 0 22 16" width="24" height="18">
+        <rect x="1" y="2" width="20" height="12" rx="2" fill="none" stroke="#A78BFA" stroke-width="1.4"/>
+        <path d="M1 6 L21 6" stroke="#A78BFA" stroke-width="1.2"/>
+        <circle cx="5" cy="10" r="0.9" fill="#A78BFA"/>
+        <circle cx="9" cy="10" r="0.9" fill="#A78BFA"/>
+        <circle cx="13" cy="10" r="0.9" fill="#A78BFA"/>
+        <circle cx="17" cy="10" r="0.9" fill="#A78BFA"/>
+      </svg>
+    </div>
+    <div class="card-num small">۴ قسط</div>
+    <div class="card-dp-row">
+      <span class="card-dp-pre">با</span>
+      <img src="digipay-logo.svg" class="card-dp" alt="digipay"/>
+    </div>
+  </div>
+
+  <!-- ================ LOGO + HALO ================ -->
+  <div class="logo-halo" id="logoHalo"></div>
+  <img class="logo" id="logo" src="asiatech-logo.png" alt="Asiatech"/>
+
+  <!-- ================ BRAND PANEL CONTENT (on right panel, slide 2) ================ -->
+  <div class="brand-panel" id="brandPanel">
+    <div class="bp-num-line">
+      <span class="bp-num" id="bpNum">۵۰۰</span>
+      <span class="bp-unit" id="bpUnit">گیگ</span>
+    </div>
+    <div class="bp-sub" id="bpSub1">
+      <span class="bp-word">اینترنت</span>
+      <span class="bp-word bp-accent">یک‌ساله</span>
+    </div>
+    <div class="bp-sub" id="bpSub2">
+      <span class="bp-word">مودم + سیم</span>
+      <span class="bp-word bp-accent">رایگان</span>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <div class="cta tapesh" id="cta">
+    <span>خرید اقساطی</span>
+    <span class="cta-sep">|</span>
+    <img class="cta-dp" src="digipay-logo.svg" alt="digipay"/>
+  </div>
+
+  <!-- Sparkle burst holder -->
+  <div class="sparkle-burst" id="burst"></div>
+
+  <script src="https://cdn.yektanet.com/assets/3rdparty/gsap@3.12.5/gsap.min.js"></script>
+  <script src="tags.js"></script>
+  <script src="script.js"></script>
+  <script>(function(){function gp(n){n=n.replace(/[\[]/,'\\[').replace(/[\]]/,'\\]');var r=new RegExp('[\\?&]'+n+'=([^&#]*)');var x=r.exec(location.search);return x===null?'':decodeURIComponent(x[1].replace(/\+/g,' '));}var cu=gp('click_url')||'https://www.google.com';document.addEventListener('click',function(){window.open(cu,'_blank');});})();</script>
+</body>
+</html>

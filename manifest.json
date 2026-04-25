@@ -1,0 +1,415 @@
+{
+  "version": "1.0",
+  "meta": {
+    "brand": "asiatech",
+    "scenario": "Card-deck shuffle revealing 500GB annual internet + modem+SIM free + 4 DigiPay installments, then morph to logo-left / brand-panel-right with heartbeat logo and glass-morph card",
+    "width": 400,
+    "height": 150,
+    "duration": 30000,
+    "layoutPattern": "custom"
+  },
+  "assets": [
+    { "id": "asiatech-logo", "file": "asiatech-logo.png", "type": "image" },
+    { "id": "digipay-logo",  "file": "digipay-logo.svg",  "type": "image" }
+  ],
+  "elements": [
+    {
+      "id": "panel",
+      "tag": "div",
+      "className": "panel",
+      "text": null,
+      "style": {
+        "position": "fixed",
+        "right": "8px",
+        "top": "12px",
+        "width": "196px",
+        "height": "128px",
+        "borderRadius": "18px",
+        "backgroundColor": "linear-gradient(145deg, #1B1038 0%, #2A1A4D 40%, #3D1F5C 70%, #4A1A4F 100%)",
+        "zIndex": -5
+      },
+      "classes": ["panel"],
+      "editable": { "move": false, "resize": true, "recolor": true, "retext": false }
+    },
+    {
+      "id": "card1",
+      "tag": "div",
+      "className": "card card-1",
+      "text": "۵۰۰ گیگ حجم اینترنت",
+      "style": {
+        "position": "fixed",
+        "left": "50%",
+        "top": "34px",
+        "width": "92px",
+        "height": "88px",
+        "borderRadius": "12px",
+        "backgroundColor": "rgba(42, 26, 77, 0.85)",
+        "color": "#22D3EE",
+        "fontFamily": "Vazirmatn, sans-serif",
+        "zIndex": 3
+      },
+      "classes": ["card", "card-1"],
+      "editable": { "move": true, "resize": false, "recolor": true, "retext": true }
+    },
+    {
+      "id": "card2",
+      "tag": "div",
+      "className": "card card-2",
+      "text": "۱ ساله اعتبار سرویس",
+      "style": {
+        "position": "fixed",
+        "left": "50%",
+        "top": "34px",
+        "width": "92px",
+        "height": "88px",
+        "borderRadius": "12px",
+        "backgroundColor": "rgba(42, 26, 77, 0.85)",
+        "color": "#FFD966",
+        "fontFamily": "Vazirmatn, sans-serif",
+        "zIndex": 3
+      },
+      "classes": ["card", "card-2"],
+      "editable": { "move": true, "resize": false, "recolor": true, "retext": true }
+    },
+    {
+      "id": "card3",
+      "tag": "div",
+      "className": "card card-3",
+      "text": "مودم + سیم رایگان",
+      "style": {
+        "position": "fixed",
+        "left": "50%",
+        "top": "34px",
+        "width": "92px",
+        "height": "88px",
+        "borderRadius": "12px",
+        "backgroundColor": "rgba(42, 26, 77, 0.85)",
+        "color": "#4ADE80",
+        "fontFamily": "Vazirmatn, sans-serif",
+        "zIndex": 3
+      },
+      "classes": ["card", "card-3"],
+      "editable": { "move": true, "resize": false, "recolor": true, "retext": true }
+    },
+    {
+      "id": "card4",
+      "tag": "div",
+      "className": "card card-4",
+      "text": "۴ قسط با دیجی‌پی",
+      "style": {
+        "position": "fixed",
+        "left": "50%",
+        "top": "34px",
+        "width": "92px",
+        "height": "88px",
+        "borderRadius": "12px",
+        "backgroundColor": "rgba(42, 26, 77, 0.85)",
+        "color": "#A78BFA",
+        "fontFamily": "Vazirmatn, sans-serif",
+        "zIndex": 3
+      },
+      "classes": ["card", "card-4"],
+      "editable": { "move": true, "resize": false, "recolor": true, "retext": true }
+    },
+    {
+      "id": "logoHalo",
+      "tag": "div",
+      "className": "logo-halo",
+      "text": null,
+      "style": {
+        "position": "fixed",
+        "left": "70px",
+        "top": "48px",
+        "width": "128px",
+        "height": "66px",
+        "borderRadius": "16px",
+        "backgroundColor": "rgba(255, 255, 255, 0.15)",
+        "zIndex": 7
+      },
+      "classes": ["logo-halo"],
+      "editable": { "move": false, "resize": false, "recolor": true, "retext": false }
+    },
+    {
+      "id": "logo",
+      "tag": "img",
+      "className": "logo",
+      "assetId": "asiatech-logo",
+      "text": null,
+      "style": {
+        "position": "fixed",
+        "left": "50%",
+        "top": "50px",
+        "height": "36px",
+        "zIndex": 9
+      },
+      "classes": ["logo"],
+      "editable": { "move": true, "resize": true, "recolor": false, "retext": false }
+    },
+    {
+      "id": "brandPanel",
+      "tag": "div",
+      "className": "brand-panel",
+      "text": null,
+      "style": {
+        "position": "fixed",
+        "right": "16px",
+        "top": "22px",
+        "width": "180px",
+        "zIndex": 8
+      },
+      "classes": ["brand-panel"],
+      "editable": { "move": false, "resize": true, "recolor": false, "retext": false }
+    },
+    {
+      "id": "bpNum",
+      "tag": "span",
+      "className": "bp-num",
+      "text": "۵۰۰",
+      "style": {
+        "color": "#FFFFFF",
+        "fontSize": "40px",
+        "fontWeight": "900",
+        "fontFamily": "Vazirmatn, sans-serif"
+      },
+      "classes": ["bp-num"],
+      "editable": { "move": false, "resize": true, "recolor": true, "retext": true }
+    },
+    {
+      "id": "bpUnit",
+      "tag": "span",
+      "className": "bp-unit",
+      "text": "گیگ",
+      "style": {
+        "color": "#A78BFA",
+        "fontSize": "16px",
+        "fontWeight": "800",
+        "fontFamily": "Vazirmatn, sans-serif"
+      },
+      "classes": ["bp-unit"],
+      "editable": { "move": false, "resize": true, "recolor": true, "retext": true }
+    },
+    {
+      "id": "bpSub1",
+      "tag": "div",
+      "className": "bp-sub",
+      "text": "اینترنت یک‌ساله",
+      "style": {
+        "color": "#E6DCFF",
+        "fontSize": "11px",
+        "fontWeight": "600",
+        "fontFamily": "Vazirmatn, sans-serif"
+      },
+      "classes": ["bp-sub"],
+      "editable": { "move": false, "resize": false, "recolor": true, "retext": true }
+    },
+    {
+      "id": "bpSub2",
+      "tag": "div",
+      "className": "bp-sub",
+      "text": "مودم + سیم رایگان",
+      "style": {
+        "color": "#E6DCFF",
+        "fontSize": "11px",
+        "fontWeight": "600",
+        "fontFamily": "Vazirmatn, sans-serif"
+      },
+      "classes": ["bp-sub"],
+      "editable": { "move": false, "resize": false, "recolor": true, "retext": true }
+    },
+    {
+      "id": "cta",
+      "tag": "div",
+      "className": "cta tapesh",
+      "text": "خرید اقساطی | دیجی‌پی",
+      "style": {
+        "position": "fixed",
+        "left": "50%",
+        "top": "4px",
+        "color": "#FFFFFF",
+        "fontSize": "13px",
+        "fontWeight": "800",
+        "fontFamily": "Vazirmatn, sans-serif",
+        "backgroundColor": "linear-gradient(180deg, #F2423A 0%, #B3201D 100%)",
+        "borderRadius": "999px",
+        "zIndex": 99
+      },
+      "classes": ["cta", "tapesh"],
+      "editable": { "move": true, "resize": false, "recolor": true, "retext": true }
+    },
+    {
+      "id": "burst",
+      "tag": "div",
+      "className": "sparkle-burst",
+      "text": null,
+      "style": {
+        "position": "fixed",
+        "inset": "0",
+        "zIndex": 9999
+      },
+      "classes": ["sparkle-burst"],
+      "editable": { "move": false, "resize": false, "recolor": false, "retext": false }
+    }
+  ],
+  "animations": [
+    {
+      "id": "logo-enter",
+      "target": "logo",
+      "type": "fromTo",
+      "enterAt": 0,
+      "duration": 0.55,
+      "from": { "opacity": 0, "scale": 0.6, "y": -10 },
+      "to":   { "opacity": 1, "scale": 1, "y": 0 },
+      "ease": "back.out(2)",
+      "repeat": 0
+    },
+    {
+      "id": "cards-fly-in",
+      "target": "card1,card2,card3,card4",
+      "type": "to",
+      "enterAt": 0.65,
+      "duration": 0.65,
+      "to": { "x": 0, "y": 0, "rotation": 0, "scale": 1, "opacity": 1 },
+      "ease": "back.out(1.7)",
+      "repeat": 0
+    },
+    {
+      "id": "logo-fade-out",
+      "target": "logo",
+      "type": "to",
+      "enterAt": 1.0,
+      "duration": 0.35,
+      "to": { "opacity": 0, "scale": 0.7 },
+      "ease": "power2.in"
+    },
+    {
+      "id": "cards-fan-out",
+      "target": "card1,card2,card3,card4",
+      "type": "to",
+      "enterAt": 2.5,
+      "duration": 0.65,
+      "to": { "x": "fanX", "y": "fanY", "rotation": "fanRot" },
+      "ease": "power3.out"
+    },
+    {
+      "id": "cards-collapse",
+      "target": "card1,card2,card3,card4",
+      "type": "to",
+      "enterAt": 6.3,
+      "duration": 0.55,
+      "to": { "x": 0, "y": 0, "scale": 0.25, "opacity": 0, "rotation": 280 },
+      "ease": "power2.in"
+    },
+    {
+      "id": "panel-enter",
+      "target": "panel",
+      "type": "fromTo",
+      "enterAt": 6.75,
+      "duration": 0.6,
+      "from": { "opacity": 0, "x": 60 },
+      "to":   { "opacity": 1, "x": 0 },
+      "ease": "power3.out"
+    },
+    {
+      "id": "logo-morph",
+      "target": "logo",
+      "type": "to",
+      "enterAt": 6.75,
+      "duration": 0.75,
+      "to": { "left": 70, "top": 50, "height": 58, "opacity": 1, "scale": 1 },
+      "ease": "power3.inOut"
+    },
+    {
+      "id": "logoHalo-in",
+      "target": "logoHalo",
+      "type": "to",
+      "enterAt": 6.8,
+      "duration": 0.55,
+      "to": { "opacity": 1 },
+      "ease": "power2.out"
+    },
+    {
+      "id": "logo-heartbeat",
+      "target": "logo",
+      "type": "keyframes",
+      "enterAt": 7.5,
+      "duration": 1.56,
+      "to": { "scale": [1.08, 1.0, 1.12, 1.0] },
+      "ease": "power2.inOut",
+      "repeat": -1
+    },
+    {
+      "id": "bpNum-flip-in",
+      "target": "bpNum",
+      "type": "fromTo",
+      "enterAt": 7.1,
+      "duration": 0.7,
+      "from": { "scale": 0.4, "opacity": 0, "rotationX": -90 },
+      "to":   { "scale": 1, "opacity": 1, "rotationX": 0 },
+      "ease": "back.out(2.2)"
+    },
+    {
+      "id": "bpNum-counter",
+      "target": "bpNum",
+      "type": "to",
+      "enterAt": 7.15,
+      "duration": 0.95,
+      "to": { "textContent": 500 },
+      "ease": "power2.out"
+    },
+    {
+      "id": "bpUnit-slide",
+      "target": "bpUnit",
+      "type": "to",
+      "enterAt": 7.75,
+      "duration": 0.45,
+      "to": { "opacity": 1, "x": 0, "scale": 1 },
+      "ease": "back.out(2.5)"
+    },
+    {
+      "id": "bpSub1-reveal",
+      "target": "bpSub1",
+      "type": "to",
+      "enterAt": 8.0,
+      "duration": 0.5,
+      "to": { "opacity": 1, "y": 0, "filter": "blur(0px)" },
+      "ease": "power3.out"
+    },
+    {
+      "id": "bpSub2-reveal",
+      "target": "bpSub2",
+      "type": "to",
+      "enterAt": 8.2,
+      "duration": 0.5,
+      "to": { "opacity": 1, "y": 0, "filter": "blur(0px)" },
+      "ease": "power3.out"
+    },
+    {
+      "id": "cta-fade-in",
+      "target": "cta",
+      "type": "to",
+      "enterAt": 6.75,
+      "duration": 0.5,
+      "to": { "opacity": 1, "left": 294, "top": 108, "scale": 0.85 },
+      "ease": "power2.out"
+    },
+    {
+      "id": "cta-pulse",
+      "target": "cta",
+      "type": "to",
+      "enterAt": 7.3,
+      "duration": 0.65,
+      "to": { "scale": 1.04 },
+      "ease": "sine.inOut",
+      "yoyo": true,
+      "repeat": -1
+    }
+  ],
+  "tracking": [
+    { "event": "VISIT_SLIDE01", "at": "DOMContentLoaded" },
+    { "event": "VISIT_SLIDE02", "at": 2.2 },
+    { "event": "VISIT_SLIDE03", "at": 6.3 },
+    { "event": "CLICK2", "target": "cta",  "trigger": "click" },
+    { "event": "CLICK3", "target": "logo", "trigger": "click" },
+    { "event": "LOOP",   "at": 29.9 }
+  ]
+}
