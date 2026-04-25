@@ -6,7 +6,12 @@
     "width": 400,
     "height": 150,
     "duration": 30000,
-    "layoutPattern": "custom"
+    "layoutPattern": "custom",
+    "scaling": {
+      "mode": "fit",
+      "stage": { "width": 400, "height": 150 },
+      "override": "bb_scale"
+    }
   },
   "assets": [
     { "id": "asiatech-logo", "file": "asiatech-logo.png", "type": "image" },

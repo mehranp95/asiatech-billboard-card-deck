@@ -1,4 +1,24 @@
 (function () {
+  // ============ Billboard scale: fit 400x150 stage into the parent slot ============
+  const STAGE_W = 400;
+  const STAGE_H = 150;
+  const stage = document.getElementById('stage');
+  const params = new URLSearchParams(location.search);
+  const scaleOverride = parseFloat(params.get('bb_scale'));
+
+  function applyScale() {
+    let s;
+    if (!isNaN(scaleOverride) && scaleOverride > 0) {
+      s = scaleOverride;
+    } else {
+      s = Math.min(window.innerWidth / STAGE_W, window.innerHeight / STAGE_H);
+      if (!isFinite(s) || s <= 0) s = 1;
+    }
+    document.documentElement.style.setProperty('--bb-scale', s);
+  }
+  applyScale();
+  window.addEventListener('resize', applyScale);
+
   const panel = document.getElementById('panel');
   const logo = document.getElementById('logo');
   const logoHalo = document.getElementById('logoHalo');
@@ -103,8 +123,8 @@
     }, `morph+=${i * 0.05}`);
   });
 
-  // Spark burst at collapse center
-  tl.call(() => spawnSparks(16, 75, window.innerWidth / 2, 55), null, 'morph+=0.4');
+  // Spark burst at collapse center (stage-local coords)
+  tl.call(() => spawnSparks(16, 75, STAGE_W / 2, 55), null, 'morph+=0.4');
 
   // Right panel slides in from right
   tl.fromTo(panel,
